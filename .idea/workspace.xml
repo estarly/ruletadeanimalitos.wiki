@@ -1,11 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <project version="4">
   <component name="ChangeListManager">
-    <list default="true" id="be17198b-f471-4aa5-b8ad-e76bf07de959" name="Default" comment="">
-      <change type="MODIFICATION" beforePath="$PROJECT_DIR$/.idea/workspace.xml" afterPath="$PROJECT_DIR$/.idea/workspace.xml" />
-      <change type="MODIFICATION" beforePath="$PROJECT_DIR$/2.0-Integracion.md" afterPath="$PROJECT_DIR$/2.0-Integracion.md" />
-      <change type="MODIFICATION" beforePath="$PROJECT_DIR$/4.0-Respuestas.md" afterPath="$PROJECT_DIR$/4.0-Respuestas.md" />
-    </list>
+    <list default="true" id="be17198b-f471-4aa5-b8ad-e76bf07de959" name="Default" comment="" />
     <ignored path="ruletadeanimalitos.wiki.iws" />
     <ignored path=".idea/workspace.xml" />
     <ignored path=".idea/dataSources.local.xml" />
@@ -25,22 +21,6 @@
   </component>
   <component name="FileEditorManager">
     <leaf>
-      <file leaf-file-name="2.0-Integracion.md" pinned="false" current-in-tab="false">
-        <entry file="file://$PROJECT_DIR$/2.0-Integracion.md">
-          <provider editor-type-id="MarkdownFxPreviewEditor">
-            <state />
-          </provider>
-          <provider selected="true" editor-type-id="split-provider[text-editor;MarkdownPreviewEditor]">
-            <state split_layout="FIRST">
-              <first_editor relative-caret-position="642">
-                <caret line="46" column="0" selection-start-line="46" selection-start-column="0" selection-end-line="46" selection-end-column="0" />
-                <folding />
-              </first_editor>
-              <second_editor />
-            </state>
-          </provider>
-        </entry>
-      </file>
       <file leaf-file-name="4.0-Respuestas.md" pinned="false" current-in-tab="true">
         <entry file="file://$PROJECT_DIR$/4.0-Respuestas.md">
           <provider editor-type-id="MarkdownFxPreviewEditor">
@@ -68,11 +48,11 @@
         <option value="$PROJECT_DIR$/2.0-Balance-Ruleta-de-Animalitos.md" />
         <option value="$PROJECT_DIR$/1.0-Integracion-Ruleta-de-Animalitos.md" />
         <option value="$PROJECT_DIR$/_Sidebar.md" />
-        <option value="$PROJECT_DIR$/3.0-Balance.md" />
         <option value="$PROJECT_DIR$/1.0-Ruleta de Animalitos.md" />
         <option value="$PROJECT_DIR$/Home.md" />
         <option value="$PROJECT_DIR$/2.0-Integracion.md" />
         <option value="$PROJECT_DIR$/4.0-Respuestas.md" />
+        <option value="$PROJECT_DIR$/3.0-Balance.md" />
       </list>
     </option>
   </component>
@@ -214,12 +194,12 @@
       <option name="number" value="Default" />
       <option name="presentableId" value="Default" />
       <updated>1494342038958</updated>
-      <workItem from="1494342040500" duration="10338000" />
+      <workItem from="1494342040500" duration="10462000" />
     </task>
     <servers />
   </component>
   <component name="TimeTrackingManager">
-    <option name="totallyTimeSpent" value="10338000" />
+    <option name="totallyTimeSpent" value="10462000" />
   </component>
   <component name="ToolWindowManager">
     <frame x="-8" y="-8" width="1936" height="1066" extended-state="6" />
@@ -265,20 +245,6 @@
         </state>
       </provider>
     </entry>
-    <entry file="file://$PROJECT_DIR$/3.0-Balance.md">
-      <provider editor-type-id="MarkdownFxPreviewEditor">
-        <state />
-      </provider>
-      <provider selected="true" editor-type-id="split-provider[text-editor;MarkdownPreviewEditor]">
-        <state split_layout="FIRST">
-          <first_editor relative-caret-position="51">
-            <caret line="3" column="0" selection-start-line="3" selection-start-column="0" selection-end-line="3" selection-end-column="0" />
-            <folding />
-          </first_editor>
-          <second_editor />
-        </state>
-      </provider>
-    </entry>
     <entry file="file://$PROJECT_DIR$/Home.md">
       <provider editor-type-id="MarkdownFxPreviewEditor">
         <state />
@@ -313,8 +279,22 @@
       </provider>
       <provider selected="true" editor-type-id="split-provider[text-editor;MarkdownPreviewEditor]">
         <state split_layout="FIRST">
-          <first_editor relative-caret-position="642">
-            <caret line="46" column="0" selection-start-line="46" selection-start-column="0" selection-end-line="46" selection-end-column="0" />
+          <first_editor relative-caret-position="0">
+            <caret line="0" column="0" selection-start-line="0" selection-start-column="0" selection-end-line="46" selection-end-column="0" />
+            <folding />
+          </first_editor>
+          <second_editor />
+        </state>
+      </provider>
+    </entry>
+    <entry file="file://$PROJECT_DIR$/3.0-Balance.md">
+      <provider editor-type-id="MarkdownFxPreviewEditor">
+        <state />
+      </provider>
+      <provider selected="true" editor-type-id="split-provider[text-editor;MarkdownPreviewEditor]">
+        <state split_layout="FIRST">
+          <first_editor relative-caret-position="0">
+            <caret line="0" column="0" selection-start-line="0" selection-start-column="0" selection-end-line="2" selection-end-column="61" />
             <folding />
           </first_editor>
           <second_editor />
