@@ -1,5 +1,7 @@
 
-- [[1.0-Integracion-Ruleta-de-Animalitos]]
-- [[2.0-Balance-Ruleta-de-Animalitos]]
+- [[1.0-Ruleta-de-Animalitos]]
+- [[2.0-Integracion]]
+- [[3.0-Balance]]
+- [[4.0-Respuestas]]
 
-![Ruleta de Animalitos-  Wiki API](http://back.ruletadeanimalitos.com/assets/img/index.png)
+![Ruleta de Animalitos - Wiki API](http://back.ruletadeanimalitos.com/assets/img/index.png)
